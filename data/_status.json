@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T22:01:15Z",
-  "generated_at_ist": "2026-12-19 03:31",
+  "generated_at": "2026-12-22T00:39:12Z",
+  "generated_at_ist": "2026-12-22 06:09",
   "sources": {
     "amfi_nav": {
       "data_date": "",
       "error": null,
-      "fetched_at": "2026-12-18T22:01:15Z",
-      "fetched_at_ist": "2026-12-19 03:31",
+      "fetched_at": "2026-12-22T00:39:12Z",
+      "fetched_at_ist": "2026-12-22 06:09",
       "label": "AMFI daily NAV",
       "ok": true,
       "out": "data/amfi_nav.csv",
-      "row_count": 14540,
+      "row_count": 14544,
       "skipped_rows": 0,
       "url": "https://www.amfiindia.com/spages/NAVAll.txt"
     }
